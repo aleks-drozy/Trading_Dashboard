@@ -1,5 +1,7 @@
 # Trading Dashboard
 
+**How it was built:** Designed and directed by Aleksandrs Drozdovs, built with Claude Code. Tests decide when it is done.
+
 A full-stack trading application in two parts: a **trade journal** for logging and reviewing your own
 trades, and a **real-time market dashboard** with live data feeds, streaming signals, and a
 paper-trading engine. The dashboard's signal engine is a Python port of a 542-line PineScript
